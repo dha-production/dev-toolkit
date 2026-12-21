@@ -1,0 +1,96 @@
+/* main.css — reset, base typography, accessibility utilities */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(64rem 38rem at 10% -8%, var(--bg-glow-1), transparent 55%),
+    radial-gradient(48rem 32rem at 100% 0%, var(--bg-glow-2), transparent 55%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.5;
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+h1, h2, h3, h4, p, ul, ol, dl, dd, pre, blockquote { margin: 0; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+code, pre, .mono { font-family: var(--font-mono); }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  left: var(--space-4);
+  top: -5rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top var(--transition-fast);
+}
+.skip-link:focus { top: var(--space-4); }
+
+.icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon--sun { display: none; }
+[data-theme="dark"] .icon--sun { display: block; }
+[data-theme="dark"] .icon--moon { display: none; }
+
+.text-link {
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+}
+.text-link:hover { text-decoration: underline; }
+
+.prose { color: var(--text-secondary); font-size: 0.94rem; line-height: 1.6; }
+.prose + .prose { margin-top: var(--space-3); }
+
+.plain-list {
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+  display: grid;
+  gap: 0.4rem;
+}
+.plain-list strong { color: var(--text-primary); }
+
+@keyframes viewFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.view-enter { animation: viewFadeIn 220ms ease; }

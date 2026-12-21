@@ -1,0 +1,82 @@
+/* responsive.css — tablet, mobile and reduced-motion rules */
+
+@media (max-width: 1024px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tool-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .only-mobile { display: inline-grid; }
+  .only-desktop { display: none; }
+
+  .site-header {
+    padding-inline: var(--space-3);
+    gap: var(--space-2);
+  }
+  .brand__version,
+  .search-box__kbd { display: none; }
+
+  .sidebar {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    bottom: 0;
+    width: min(290px, 84vw);
+    height: calc(100vh - var(--header-height));
+    transform: translateX(-105%);
+    box-shadow: var(--shadow-lg);
+  }
+  .app-shell.is-mobile-open .sidebar { transform: translateX(0); }
+  .app-shell[data-sidebar-collapsed="true"] .sidebar {
+    width: min(290px, 84vw);
+    padding-inline: var(--space-3);
+  }
+  .app-shell[data-sidebar-collapsed="true"] .nav-group__title,
+  .app-shell[data-sidebar-collapsed="true"] .nav-link__label,
+  .app-shell[data-sidebar-collapsed="true"] .nav-badge,
+  .app-shell[data-sidebar-collapsed="true"] .sidebar__footer {
+    display: block;
+  }
+  .app-shell[data-sidebar-collapsed="true"] .nav-link {
+    justify-content: flex-start;
+    padding-inline: 0.65rem;
+  }
+
+  .main-content { padding: var(--space-4) var(--space-3) var(--space-6); }
+  .hero-banner { padding: var(--space-5); }
+  .page-header--split { flex-direction: column; align-items: flex-start; }
+
+  .hash-row, .kv-row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+  .hash-row .btn, .kv-row .btn { justify-self: start; }
+  .color-row { flex-direction: column; align-items: stretch; }
+
+  .toast-root {
+    left: var(--space-3);
+    right: var(--space-3);
+    bottom: var(--space-3);
+  }
+  .toast { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .brand__text { display: none; }
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+  .kpi-card { padding: var(--space-3); }
+  .kpi-card__value { font-size: 1.15rem; }
+  .hero-banner__actions .btn { width: 100%; }
+  .search-box__input { padding-right: 0.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
