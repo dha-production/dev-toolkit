@@ -9,11 +9,10 @@ import { actionButton, emptyState, noteBox, panel, selectField, toolbar } from "
 import { renderToolCard } from "../components/tool-card.js";
 import { CATEGORIES, CATEGORY_BY_ID, TOOLS, TOOL_BY_ID, searchTools, toolsInCategory } from "../tools/index.js";
 
-const REPO_URL = "https://github.com/dha-production/dev-toolkit";
-const ORG_URL = "https://github.com/dha-production";
+const REPO_URL = "https://github.com/dhall-afdhal/dev-toolkit";
 const PERSONAL_URL = "https://github.com/dhall-afdhal";
 const WEBSITE_URL = "https://dhaproduction.com";
-const PLANNED_DEMO_URL = "https://dha-production.github.io/dev-toolkit/";
+const PLANNED_DEMO_URL = "https://dhall-afdhal.github.io/dev-toolkit/";
 
 function makeCard(tool, ctx) {
   return renderToolCard(tool, {
@@ -459,8 +458,7 @@ export function renderAbout(container) {
           h(
             "div",
             { class: "kv-list" },
-            linkRow("Repository", "github.com/dha-production/dev-toolkit", REPO_URL),
-            linkRow("Organization", "DHA Production (GitHub)", ORG_URL),
+            linkRow("Repository", "github.com/dhall-afdhal/dev-toolkit", REPO_URL),
             linkRow("Developer", "Afdhal (@dhall-afdhal)", PERSONAL_URL),
             linkRow("Website", "dhaproduction.com", WEBSITE_URL),
             h("div", { class: "kv-row" }, h("span", { class: "kv-row__label" }, "Live Demo (planned)"), h("span", { class: "field__hint" }, `${PLANNED_DEMO_URL} — not deployed yet`)),

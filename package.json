@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "Afdhal <https://dhaproduction.com>",
-  "homepage": "https://github.com/dha-production/dev-toolkit",
+  "homepage": "https://github.com/dhall-afdhal/dev-toolkit",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dha-production/dev-toolkit.git"
+    "url": "https://github.com/dhall-afdhal/dev-toolkit.git"
   },
   "bugs": {
-    "url": "https://github.com/dha-production/dev-toolkit/issues"
+    "url": "https://github.com/dhall-afdhal/dev-toolkit/issues"
   },
   "scripts": {
     "test": "node --test"

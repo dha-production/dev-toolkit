@@ -46,7 +46,7 @@ Designed for programmers, computer science students, software engineers, and web
 
 > **Deployment status:** Planned — **not deployed yet.** The URL below will become active once the repository is pushed and GitHub Pages is enabled.
 
-Planned URL: <https://dha-production.github.io/dev-toolkit/>
+Planned URL: <https://dhall-afdhal.github.io/dev-toolkit/>
 
 ## Screenshots
 
@@ -177,7 +177,7 @@ dev-toolkit/
 ## Installation
 
 ```bash
-git clone https://github.com/dha-production/dev-toolkit.git
+git clone https://github.com/dhall-afdhal/dev-toolkit.git
 cd dev-toolkit
 ```
 
@@ -243,7 +243,7 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and ou
 
 ## Issues and Support
 
-- Bug reports & feature requests: [GitHub Issues](https://github.com/dha-production/dev-toolkit/issues)
+- Bug reports & feature requests: [GitHub Issues](https://github.com/dhall-afdhal/dev-toolkit/issues)
 - Security vulnerabilities: see [SECURITY.md](SECURITY.md)
 
 ## License
@@ -254,9 +254,8 @@ Released under the [MIT License](LICENSE). Copyright &copy; 2026 Afdhal &amp; DH
 
 **Afdhal** — **DHA Production**
 
-- GitHub Personal: <https://github.com/dhall-afdhal>
-- GitHub Organization: <https://github.com/dha-production>
-- Repository: <https://github.com/dha-production/dev-toolkit>
+- GitHub: <https://github.com/dhall-afdhal>
+- Repository: <https://github.com/dhall-afdhal/dev-toolkit>
 - Website: <https://dhaproduction.com>
 
 ## Acknowledgements

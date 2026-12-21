@@ -11,7 +11,7 @@ Thank you for your interest in contributing to **DevToolkit**! Contributions of 
 
 ## Getting Started
 
-1. Fork the repository: <https://github.com/dha-production/dev-toolkit>.
+1. Fork the repository: <https://github.com/dhall-afdhal/dev-toolkit>.
 2. Clone your fork and create a branch:
    ```bash
    git clone https://github.com/<your-username>/dev-toolkit.git

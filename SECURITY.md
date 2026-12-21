@@ -28,7 +28,7 @@ DevToolkit is designed to process developer data locally in the browser:
 Please **do not open a public issue** for security vulnerabilities.
 
 1. Use GitHub's private vulnerability reporting on the repository:
-   <https://github.com/dha-production/dev-toolkit/security/advisories/new>
+   <https://github.com/dhall-afdhal/dev-toolkit/security/advisories/new>
 2. If private reporting is unavailable, contact the maintainer through <https://dhaproduction.com> to request a private channel before sharing exploit details.
 
 Please include:
